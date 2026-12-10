@@ -215,7 +215,7 @@ const specs = car => {
   return details.length ? `<p class="specs">${details.join(' · ')}</p>` : '';
 };
 const whatsButton = id => `<button class="button wa" type="button" data-whatsapp="${id}">${icon('chat')} ${t("سول عليها فواتساب")}</button>`;
-const photo = (car, angle = 0) => `assets/${car.id}-${angle}.jpg`;
+const photo = (car, angle = 0) => `${car.id}-${angle}.jpg`;
 const card = car => `<article class="card"><a class="car-photo" href="#car/${car.id}" aria-label="${t("تفاصيل")} ${car.name}"><img src="${photo(car)}" alt="${car.name}" loading="lazy" width="500" height="300">${car.type ? `<span class="tag">${t(car.type)}</span>` : ''}</a><div class="card-body"><div class="car-head"><h3 dir="ltr">${car.name}</h3>${price(car)}</div>${specs(car)}<div class="card-actions">${whatsButton(car.id)}<a class="outline" href="#car/${car.id}">${t("التفاصيل")}</a></div></div></article>`;
 function home() {
   return `<section class="hero"><div class="wrap hero-copy"><span class="eyebrow">${icon('pin')} ${t("مراكش، المغرب")}</span><h1>${t("كرّي طوموبيلك")}<br><span>${t("بسهولة فمراكش")}</span></h1><p>${t("كراء السيارات بمدينة مراكش. أحسن العروض بأثمنة ابتداءً من 300 درهم.")}</p></div></section>
@@ -484,4 +484,5 @@ render();
   };
   render();
 }
+
 

@@ -146,3 +146,4 @@ Object.assign(translations, {
     "Demandez à l’agence les garanties, exclusions et franchises."
   ]
 });
+
